@@ -1,0 +1,7 @@
+model: "gemini-2.0-pro-exp-0211"
+temperature: 0.2
+max_iterations: 50
+context_window: 2000000
+agent_name: "Antigravity"
+workspace_root: "."
+log_level: "INFO"

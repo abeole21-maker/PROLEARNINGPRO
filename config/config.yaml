@@ -1,0 +1,16 @@
+agent_name: "ProLearnPro Agent"
+model: "gemini-1.5-pro-002"
+temperature: 0.7
+max_iterations: 30
+context_window: 1000000
+environment:
+  os: "windows"
+  shell: "powershell"
+logging:
+  level: "INFO"
+tools:
+  - "read_file"
+  - "write_to_file"
+  - "run_command"
+  - "list_dir"
+  - "search"
